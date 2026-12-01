@@ -1,4 +1,4 @@
-# Flight Booking System
+# AeroBook — Full-Stack Flight Booking Platform
 
 ![Flight Booking System](docs/banner.png)
 
